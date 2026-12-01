@@ -3,6 +3,10 @@
 All notable changes to `dsh-market-info` are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [SemVer](https://semver.org/).
 
+## [1.10.5] — 2026-12-02
+
+- 新增 SERVICE_VERSION 运行时常量（与 package.json 同步），供生命周期引擎做版本漂移检测；行为不变，测试全绿。
+
 ## [1.10.4] — 2026-11-19
 
 - Align with DeepSeek Harness 0.2.2-rc.5: `engines.dsh` raised to `>=0.2.2-rc.5`; the client slot contract and the host tools / systemPrompt / webServer interfaces are unchanged. 29/29 tests pass; the README compatibility line now names 0.2.2-rc.5.
