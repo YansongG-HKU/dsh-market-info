@@ -1,0 +1,23 @@
+# M2-2 CI 版本门禁：tag 推送时校验 package.json / 运行时常量 / CHANGELOG 三处版本一致。
+# 模板来自 _artifacts/ple/m2-20261202/templates，落地时只替换注释里的仓库名。
+name: release-gate
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: version consistency gate
+        run: node scripts/verify-release.mjs
