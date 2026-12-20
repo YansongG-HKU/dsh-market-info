@@ -191,7 +191,7 @@ GDELT DOC API 频繁限流（429），已退避 15 分钟。
 - 工具名不变：`ml_feed` / `ml_search` / `ml_read` / `ml_quotes`
 
 ## 许可
-MIT，见 [LICENSE](./LICENSE)。
+MITNC-1.0，见 [LICENSE](./LICENSE)。
 
 
 See [2026-11-08 hardening and validation](docs/HARDENING-20261108.md).
