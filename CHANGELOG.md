@@ -3,6 +3,12 @@
 All notable changes to `dsh-market-info` are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [SemVer](https://semver.org/).
 
+## [1.10.9] — 2027-01-01
+
+- 对齐 DeepSeek Harness 0.4.0-rc.2（Desktop）：`engines.dsh` 由 `^0.3.0-rc.2` 升到 `^0.4.0-rc.2`，package.json 与运行时版本常量同步到 1.10.9；0.4.0-rc.2 桌面运行时该插件行 active（rows>0、fiberPhase=active），本地回归 29/29 通过。
+- 新增原创 `icon.svg`（36×36 透明底三根蜡烛图）并导出 `./icon`、列入 `files`；新增 locale/en.json、locale/zh.json 提供 `meta`，并加入 `./locale/*.json` 导出与 `files`。
+- 同步远端许可证变更：LICENSE、README 与 package.json 的 license 更新为 MITNC-1.0（`SEE LICENSE IN LICENSE`）。
+
 ## [1.10.8] — 2026-12-15
 
 - 对齐 DeepSeek Harness 0.3.0-rc.2（Desktop）：`engines.dsh` 由 `^0.3.0-rc.1` 升到 `^0.3.0-rc.2`，`SERVICE_VERSION`（lib/service.mjs）与 package.json 同步到 1.10.8（手写 client.js 无版本常量、本版未改）；0.3.0-rc.1 → 0.3.0-rc.2 的唯一升级项是自动电脑操作从可选组合包移入内置插件设置（cua-bundle-retired），本插件未使用该组合包或相关配置，其余公开扩展点无变化；0.3.0-rc.2 桌面运行时该插件行 active，本地回归 29/29 通过。

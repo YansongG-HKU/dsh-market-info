@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="Market info">
+  <g stroke-linecap="round">
+    <path d="M10 8.5v4M10 23v4.5M18 12v4M18 24.5V28M26 7.5v4.5M26 19v4" stroke="#64748b" stroke-width="1.8"/>
+    <rect x="7" y="12.5" width="6" height="10.5" rx="1.6" fill="#2f7d63"/>
+    <rect x="15" y="16" width="6" height="8.5" rx="1.6" fill="#b4552f"/>
+    <rect x="23" y="12" width="6" height="7" rx="1.6" fill="#2f7d63"/>
+  </g>
+</svg>
